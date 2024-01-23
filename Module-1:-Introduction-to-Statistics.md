@@ -1,4 +1,3 @@
-# Module 1: Introduction to Statistics
 
 ## Basic Statistical Terms
 
