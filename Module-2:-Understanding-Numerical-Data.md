@@ -1,4 +1,3 @@
-# Module 2: Understanding Numerical Data
 
 In this module, I delved into the intricacies of numerical data, focusing on understanding its central tendencies, dispersion, and overall distribution. Here's a summary of the key concepts I've learned:
 
